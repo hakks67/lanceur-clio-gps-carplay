@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
-  "notes": "Mise à jour du logiciel V1.0.1 : première version APK du Lanceur Clio GPS CarPlay (accueil GPS style CarPlay, onglets Route/Voiture/Loisirs/Outils, lecteur média, thèmes, mise à jour automatisée).",
-  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.1/LanceurClioGPS-1.0.1.apk"
+  "version": "1.0.2",
+  "notes": "Mise à jour du logiciel V1.0.2 : écran optimisé 1280×720, animations météo, case média optimisée, menu doublon supprimé, thèmes dans les Réglages, bouton rond Réglages, sous-menus en cartes comme Lanceur Hakan, Stations avec carte, logos et prix colorés, Voyages avec prix de péage, Tram et bus avec tout le réseau CTS, Autour de moi.",
+  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.2/LanceurClioGPS-1.0.2.apk"
 }
