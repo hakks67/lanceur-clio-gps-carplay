@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "versionCode": 105,
-  "url": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.5/LanceurHK-1.0.5.apk",
-  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.5/LanceurHK-1.0.5.apk",
-  "notes": "Mise à jour du logiciel V1.0.5 : plein écran recopié du Lanceur Hakan, panneau d'entrée de ville, ciel adapté à l'heure et à la vraie météo, météo simple en bas, fond uniforme, affichage 4G, accueil personnalisable et cases libres, réglages et mises à jour comme le Lanceur Hakan, page Applications pro. Le lanceur s'appelle maintenant Lanceur HK.",
-  "sha256": "08723ba25e5364b1588d36cb990fe4c7e813a9bda4d6ac720acc107c91b323c5"
+  "version": "1.0.6",
+  "versionCode": 106,
+  "url": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.6/LanceurHK-1.0.6.apk",
+  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.6/LanceurHK-1.0.6.apk",
+  "notes": "Mise à jour du logiciel V1.0.6 : correction plein écran, l'application prend maintenant tout l'écran comme le Lanceur Hakan.",
+  "sha256": "59c5be55170f53b4ffa3d0a5f5c3ba33f7aa958fa05460ee42e10e2ea8913459"
 }
