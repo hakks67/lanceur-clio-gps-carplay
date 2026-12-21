@@ -1,5 +1,8 @@
 {
-  "version": "1.0.4",
-  "notes": "Mise à jour du logiciel V1.0.4 : plein écran corrigé pour de vrai. L'application remplit maintenant tout l'écran de l'autoradio, bord à bord, sans bandes ni rien de coupé, sur l'accueil et tous les écrans. Diagnostic des mesures d'écran ajouté dans les Réglages.",
-  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.4/LanceurClioGPS-1.0.4.apk"
+  "version": "1.0.5",
+  "versionCode": 105,
+  "url": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.5/LanceurHK-1.0.5.apk",
+  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.5/LanceurHK-1.0.5.apk",
+  "notes": "Mise à jour du logiciel V1.0.5 : plein écran recopié du Lanceur Hakan, panneau d'entrée de ville, ciel adapté à l'heure et à la vraie météo, météo simple en bas, fond uniforme, affichage 4G, accueil personnalisable et cases libres, réglages et mises à jour comme le Lanceur Hakan, page Applications pro. Le lanceur s'appelle maintenant Lanceur HK.",
+  "sha256": "08723ba25e5364b1588d36cb990fe4c7e813a9bda4d6ac720acc107c91b323c5"
 }
