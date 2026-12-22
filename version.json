@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "versionCode": 106,
-  "url": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.6/LanceurHK-1.0.6.apk",
-  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.6/LanceurHK-1.0.6.apk",
-  "notes": "Mise à jour du logiciel V1.0.6 : correction plein écran, l'application prend maintenant tout l'écran comme le Lanceur Hakan.",
-  "sha256": "59c5be55170f53b4ffa3d0a5f5c3ba33f7aa958fa05460ee42e10e2ea8913459"
+  "version": "1.0.7",
+  "versionCode": 107,
+  "url": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.7/LanceurHK-1.0.7.apk",
+  "apk": "https://github.com/hakks67/lanceur-clio-gps-carplay/releases/download/v1.0.7/LanceurHK-1.0.7.apk",
+  "notes": "Mise à jour du logiciel V1.0.7 : grande case CarPlay, onglets à l'identique du Lanceur Hakan, Stations avec bulle complète, schéma avec ta Clio en entière et points déplaçables, entretien noté dans le schéma, formulaire de plein comme ta capture.",
+  "sha256": "2b7bf902af46210cf1aedb88b4b789125297e0038efcb29e4e9a11a8048392d7"
 }
